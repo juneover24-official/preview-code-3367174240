@@ -1,7 +1,7 @@
 {
   "qq_number": "3367174240",
   "group_number": "1125611403",
-  "updated_at": "2026-12-05T06:06:09+00:00",
+  "updated_at": "2026-12-05T06:06:58+00:00",
   "skins": [
     {
       "name": "青栀の奶油泡芙音效一大",
@@ -240,6 +240,13 @@
       "thumb": "青栀の栗子糕二大.bds_py_26_light_thumb.png",
       "full": "青栀の栗子糕二大.bds_py_26_light_thumb.png",
       "file_id": "c2f664c95df90e358a120f58db5b02b6"
+    },
+    {
+      "name": "青栀の栗子糕音效一大",
+      "file": "青栀の栗子糕一大.bds",
+      "thumb": "青栀の栗子糕一大.bds_py_26_light_thumb.png",
+      "full": "青栀の栗子糕一大.bds_py_26_light_thumb.png",
+      "file_id": "8a0d70e2a8b661c11c19543966ed67fc"
     }
   ]
 }
