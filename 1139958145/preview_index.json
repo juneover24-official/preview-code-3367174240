@@ -1,7 +1,7 @@
 {
   "qq_number": "3367174240",
   "group_number": "1139958145",
-  "updated_at": "2026-12-12T15:39:46+00:00",
+  "updated_at": "2026-12-12T17:21:34+00:00",
   "skins": [
     {
       "name": "青栀の暹罗猫音效一大",
@@ -16,6 +16,13 @@
       "thumb": "青栀の暹罗猫二大.bds_py_26_light_thumb.png",
       "full": "青栀の暹罗猫二大.bds_py_26_light_thumb.png",
       "file_id": "59e7c4a9829373357664420e83310df1"
+    },
+    {
+      "name": "青栀の暹罗猫音效一小",
+      "file": "青栀の暹罗猫一小.bds",
+      "thumb": "青栀の暹罗猫一小.bds_py_26_light_thumb.png",
+      "full": "青栀の暹罗猫一小.bds_py_26_light_thumb.png",
+      "file_id": "a4eefc86f9f104eccf9659a8c40e7f55"
     }
   ]
 }
