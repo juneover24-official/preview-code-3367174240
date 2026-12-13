@@ -1,7 +1,7 @@
 {
   "qq_number": "3367174240",
   "group_number": "1125611403",
-  "updated_at": "2026-12-13T14:38:09+00:00",
+  "updated_at": "2026-12-13T14:38:14+00:00",
   "skins": [
     {
       "name": "青栀の奶油泡芙音效一大",
@@ -340,18 +340,18 @@
       "file_id": "08e751571c7b20191bc6b1c0c280f10d"
     },
     {
-      "name": "青栀の圣诞小狗音效二小",
-      "file": "掉落青栀の圣诞小狗二小.bdi",
-      "thumb": "掉落青栀の圣诞小狗二小.bdi_py_26_light_thumb.png",
-      "full": "掉落青栀の圣诞小狗二小.bdi_py_26_light_thumb.png",
-      "file_id": "6882e45618a6fce01b512ca13f67bb76"
-    },
-    {
       "name": "青栀の圣诞小狗音效一小",
       "file": "掉落青栀の圣诞小狗一小.bds",
       "thumb": "掉落青栀の圣诞小狗一小.bds_py_26_light_thumb.png",
       "full": "掉落青栀の圣诞小狗一小.bds_py_26_light_thumb.png",
       "file_id": "e7e7d0866d32d2ff00939e6cbb9d1e7a"
+    },
+    {
+      "name": "青栀の圣诞小狗音效二小",
+      "file": "掉落青栀の圣诞小狗二小.bdi",
+      "thumb": "掉落青栀の圣诞小狗二小.bdi_py_26_light_thumb.png",
+      "full": "掉落青栀の圣诞小狗二小.bdi_py_26_light_thumb.png",
+      "file_id": "6882e45618a6fce01b512ca13f67bb76"
     }
   ]
 }
