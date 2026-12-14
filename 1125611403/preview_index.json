@@ -1,7 +1,7 @@
 {
   "qq_number": "3367174240",
   "group_number": "1125611403",
-  "updated_at": "2026-12-14T09:11:54+00:00",
+  "updated_at": "2026-12-14T09:34:52+00:00",
   "skins": [
     {
       "name": "青栀の奶油泡芙音效一大",
@@ -373,6 +373,13 @@
       "thumb": "掉落青栀の圣诞小狗二大.bdi_py_26_light_thumb.png",
       "full": "掉落青栀の圣诞小狗二大.bdi_py_26_light_thumb.png",
       "file_id": "f797479d82781a7f181b86752847273d"
+    },
+    {
+      "name": "青栀の圣诞小狗音效一小",
+      "file": "掉落青栀の圣诞小狗一小.bdi",
+      "thumb": "掉落青栀の圣诞小狗一小.bdi_py_26_light_thumb.png",
+      "full": "掉落青栀の圣诞小狗一小.bdi_py_26_light_thumb.png",
+      "file_id": "b98ab4badbc78af0aa396a256599d229"
     }
   ]
 }
