@@ -1,7 +1,7 @@
 {
   "qq_number": "3367174240",
   "group_number": "1139958145",
-  "updated_at": "2026-12-20T16:25:55+00:00",
+  "updated_at": "2026-12-26T12:18:56+00:00",
   "skins": [
     {
       "name": "青栀の暹罗猫音效一大",
@@ -100,6 +100,13 @@
       "thumb": "青栀の爆辣炒米粉二小.bds_py_26_light_thumb.png",
       "full": "青栀の爆辣炒米粉二小.bds_py_26_light_thumb.png",
       "file_id": "1bf838b8fc4b3c0bfb9da802ea560362"
+    },
+    {
+      "name": "青栀の兔兔奶油面包音效一大",
+      "file": "青栀の兔兔奶油面包一大.bds",
+      "thumb": "青栀の兔兔奶油面包一大.bds_py_26_light_thumb.png",
+      "full": "青栀の兔兔奶油面包一大.bds_py_26_light_thumb.png",
+      "file_id": "27a9e07c181f0eeb8e63d35af93d87a7"
     }
   ]
 }
